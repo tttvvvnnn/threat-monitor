@@ -1,3 +1,5 @@
+from io import StringIO
+from pathlib import Path
 from unittest.mock import Mock, patch
 
 import pytest
@@ -17,9 +19,10 @@ def test_levels(score, index):
     assert (row["score"], row["level"]) == (score, LEVELS[index])
 
 
-def test_log(tmp_path):
-    path = tmp_path / "eve"
-    path.write_text("bad\n" + open("data/eve.json").read())
+def test_log():
+    content = "bad\n" + Path("data/eve.json").read_text(encoding="utf8")
+    path = Mock(spec=Path)
+    path.open.side_effect = lambda **kwargs: StringIO(content)
     assert len(analyze(path, 10)) == 5
     assert len(analyze(path, 13)) == 4
 
@@ -44,3 +47,4 @@ def test_limit(get):
 def test_timeout(get):
     assert Reputation("test", 0).lookup("1.1.1.1") is None
     get.assert_called_once()
+

@@ -1,0 +1,14 @@
+[
+  {
+    "ip": "1.1.1.1",
+    "count": 10,
+    "queries": 10,
+    "severity": 0,
+    "malicious": 0,
+    "partial": false,
+    "score": 20,
+    "level": "Низкий",
+    "action": "Журнал",
+    "mode": "live"
+  }
+]
