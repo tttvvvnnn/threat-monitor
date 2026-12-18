@@ -1,0 +1,62 @@
+[
+  {
+    "ip": "192.0.2.1",
+    "count": 2,
+    "queries": 1,
+    "severity": 5,
+    "malicious": 0,
+    "partial": false,
+    "score": 9,
+    "level": "Низкий",
+    "action": "Журнал",
+    "mode": "demo"
+  },
+  {
+    "ip": "192.0.2.2",
+    "count": 10,
+    "queries": 9,
+    "severity": 10,
+    "malicious": 1,
+    "partial": false,
+    "score": 35,
+    "level": "Средний",
+    "action": "Предупреждение",
+    "mode": "demo"
+  },
+  {
+    "ip": "192.0.2.3",
+    "count": 13,
+    "queries": 12,
+    "severity": 10,
+    "malicious": 6,
+    "partial": false,
+    "score": 66,
+    "level": "Высокий",
+    "action": "Уведомление",
+    "mode": "demo"
+  },
+  {
+    "ip": "192.0.2.4",
+    "count": 16,
+    "queries": 15,
+    "severity": 20,
+    "malicious": 9,
+    "partial": false,
+    "score": 95,
+    "level": "Критический",
+    "action": "Уведомление и имитация блокировки",
+    "mode": "demo"
+  },
+  {
+    "ip": "192.0.2.5",
+    "count": 12,
+    "queries": 12,
+    "severity": 0,
+    "malicious": 0,
+    "partial": false,
+    "score": 24,
+    "level": "Низкий",
+    "action": "Журнал",
+    "mode": "demo"
+  }
+]
